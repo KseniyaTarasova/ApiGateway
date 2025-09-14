@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: api-gateway
+
+service-url:
+  user: http://localhost:8081
+  auth: http://localhost:8082
+  order: http://localhost:8083
+
+server:
+  port: 8080
